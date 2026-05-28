@@ -1,0 +1,8 @@
+pip install pymupdf \
+pdfplumber \
+pytesseract \
+pillow \
+langchain \
+langchain-aws \
+langchain-community \
+boto3
